@@ -1,3 +1,4 @@
+NOTES:
 Player in python game:
 _ Module: each .py file is a module  -> separating code into modules like separate a book into chapters
   => easy to search, reuseable and maintain, and make the testing case happier
@@ -14,3 +15,7 @@ and the simple Game loop has 3 steps:
     3. Draw the game to the screen
 -> but sometime need to add the time bonus after 3 step to makes sure the game doesn't run too fast if it processes a frame quickly
 
+_ Delta time (Δtime- dt): represent the time elapsed between the current frame and previous frame
+(pygame.clock.tick()-> return to milliseconds since last call)
+
+_Using the Group to hold and manages multi game objects![alt text](image.png)
