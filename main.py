@@ -1,6 +1,8 @@
 import pygame
 from constants import *  # noqa: F403
 from player import Player
+from asteroid import Asteroid
+from asteroidfield import AsteroidField
 
 def main(): 
     pygame.init()
@@ -8,13 +10,19 @@ def main():
     
     updatable = pygame.sprite.Group()
     drawable = pygame.sprite.Group()
+    asteroid = pygame.sprite.Group()
+    
     Player.containers =(updatable,drawable)
+    Asteroid.containers =(asteroid, updatable, drawable)
+    AsteroidField.containers =(updatable)
+    asteroid_field = AsteroidField()
 
     half_width = SCREEN_WIDTH/2
     half_height = SCREEN_HEIGHT/2
     player = Player(half_width,half_height)
     dt = 0
     clock = pygame.time.Clock()
+
     while (True):
         # Make the window button work
         for event in pygame.event.get():
