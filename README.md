@@ -19,3 +19,4 @@ _ Delta time (Δtime- dt): represent the time elapsed between the current frame 
 (pygame.clock.tick()-> return to milliseconds since last call)
 
 _Using the Group to hold and manages multi game objects![alt text](image.png)
+_Collisions detection
